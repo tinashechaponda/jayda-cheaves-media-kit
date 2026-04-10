@@ -1,0 +1,579 @@
+/* ================================
+   JAYDA CHEAVES — MEDIA KIT
+   ================================ */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --black: #0A0A0A;
+  --white: #FFFFFF;
+  --blush: #F4B8C1;
+  --warm-gray: #F7F4F2;
+  --text-gray: #6B6B6B;
+  --light-border: rgba(0, 0, 0, 0.06);
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* ---- Reusable labels & titles ---- */
+
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--blush);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  margin-bottom: 3rem;
+}
+
+/* ================================
+   1. HERO
+   ================================ */
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--black);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--blush);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: var(--black);
+  opacity: 0.35;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  padding: 4rem 5vw;
+  width: 100%;
+  background: linear-gradient(to top, rgba(10, 10, 10, 0.92) 0%, rgba(10, 10, 10, 0.6) 50%, transparent 100%);
+}
+
+.hero-name {
+  font-size: clamp(3rem, 8vw, 7rem);
+  color: var(--white);
+  letter-spacing: 0.04em;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(0.875rem, 1.5vw, 1.125rem);
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  color: var(--blush);
+  text-transform: uppercase;
+}
+
+/* ================================
+   2. BY THE NUMBERS
+   ================================ */
+
+.stats {
+  padding: 5rem 5vw;
+  background: var(--white);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 2rem 1rem;
+  border: 1px solid var(--light-border);
+  border-radius: 4px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.06);
+}
+
+.stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-weight: 700;
+  color: var(--blush);
+  line-height: 1.1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-gray);
+}
+
+/* ================================
+   3. ABOUT
+   ================================ */
+
+.about {
+  padding: 6rem 5vw;
+  background: var(--warm-gray);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.about-photo {
+  width: 100%;
+  height: 550px;
+  background: var(--blush);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: var(--black);
+  opacity: 0.6;
+}
+
+.about-text .section-title {
+  margin-bottom: 1.75rem;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  color: #3a3a3a;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+/* ================================
+   4. BRANDS / THE PORTFOLIO
+   ================================ */
+
+.brands {
+  padding: 6rem 5vw;
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
+}
+
+.brands .section-label {
+  color: var(--blush);
+}
+
+.brands .section-title {
+  color: var(--white);
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.brand-card {
+  text-align: left;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.brand-card:hover {
+  border-color: var(--blush);
+}
+
+.brand-photo {
+  width: 100%;
+  height: 260px;
+  background: rgba(244, 184, 193, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: var(--blush);
+}
+
+.brand-name {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 1.5rem 1.5rem 0.75rem;
+  color: var(--white);
+}
+
+.brand-desc {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #999;
+  padding: 0 1.5rem 1.75rem;
+}
+
+/* ================================
+   5. AUDIENCE
+   ================================ */
+
+.audience {
+  padding: 6rem 5vw;
+  background: var(--warm-gray);
+  text-align: center;
+}
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.audience-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 2.5rem 1.5rem;
+  background: var(--white);
+  border-radius: 6px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.audience-stat {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.1;
+}
+
+.audience-detail {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ================================
+   6. PAST PARTNERSHIPS
+   ================================ */
+
+.partnerships {
+  padding: 6rem 5vw;
+  background: var(--white);
+  text-align: center;
+}
+
+.partners-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.partner-logo {
+  width: 150px;
+  height: 80px;
+  background: var(--warm-gray);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-gray);
+}
+
+/* ================================
+   7. SERVICES
+   ================================ */
+
+.services {
+  padding: 6rem 5vw;
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
+}
+
+.services .section-label {
+  color: var(--blush);
+}
+
+.services .section-title {
+  color: var(--white);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.service-card {
+  padding: 2.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.service-card:hover {
+  border-color: var(--blush);
+  background: rgba(244, 184, 193, 0.05);
+}
+
+.service-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--white);
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #888;
+}
+
+/* ================================
+   8. CONTACT
+   ================================ */
+
+.contact {
+  padding: 6rem 5vw;
+  background: var(--warm-gray);
+  text-align: center;
+}
+
+.contact .section-label {
+  color: var(--blush);
+}
+
+.contact-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 2.5rem;
+  color: var(--black);
+}
+
+.contact-details {
+  max-width: 500px;
+  margin: 0 auto 2rem;
+}
+
+.contact-details p {
+  font-size: 1.05rem;
+  margin-bottom: 0.6rem;
+  color: #3a3a3a;
+}
+
+.contact-details strong {
+  font-weight: 600;
+  color: var(--black);
+}
+
+.contact-note {
+  font-size: 0.85rem;
+  color: var(--text-gray);
+  font-style: italic;
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+
+.footer {
+  padding: 2.5rem 5vw;
+  background: var(--black);
+  text-align: center;
+}
+
+.footer p {
+  font-size: 0.75rem;
+  color: #555;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+
+@media (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .audience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-overlay {
+    padding: 3rem 6vw;
+  }
+
+  .hero-name {
+    font-size: clamp(2.5rem, 10vw, 4rem);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-photo {
+    height: 400px;
+  }
+
+  .brands-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .audience-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .audience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-overlay {
+    padding: 2.5rem 5vw;
+  }
+}
+
+/* ================================
+   PRINT STYLES
+   ================================ */
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .hero {
+    min-height: auto;
+    height: 60vh;
+    page-break-after: always;
+  }
+
+  .stats,
+  .about,
+  .brands,
+  .audience,
+  .partnerships,
+  .services,
+  .contact {
+    page-break-inside: avoid;
+    padding: 3rem 5vw;
+  }
+
+  .stat-card:hover,
+  .brand-card:hover,
+  .service-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
